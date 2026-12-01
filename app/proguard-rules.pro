@@ -1,0 +1,1 @@
+# RanEddie Authentication ProGuard rules
