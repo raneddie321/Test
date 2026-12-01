@@ -1,0 +1,11 @@
+<resources>
+ <style name="Theme.RanEddieAuth" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+  <item name="colorPrimary">#D92332</item>
+  <item name="colorPrimaryVariant">#A81825</item>
+  <item name="colorSecondary">#D92332</item>
+  <item name="android:fontFamily">sans</item>
+  <item name="android:statusBarColor">#111318</item>
+  <item name="android:navigationBarColor">#111318</item>
+  <item name="android:windowLightStatusBar">false</item>
+ </style>
+</resources>
