@@ -157,7 +157,7 @@ class MainActivity : ComponentActivity() {
  private fun save() { store.save(accounts) }
  private fun layout() = LinearLayout(this).apply {
   orientation = LinearLayout.VERTICAL
-  setPadding(22)
+  setPadding(22, 22, 22, 22)
   setBackgroundColor(Color.rgb(17, 19, 24))
  }
  private fun label(value: String, size: Float, bold: Boolean) = TextView(this).apply {
