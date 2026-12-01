@@ -16,7 +16,7 @@ Android authenticator MVP (Kotlin).
 Open this repository in Android Studio or run the **Build Android APK** workflow under Actions. The artifact is named `raneddie-authentication-debug-apk`.
 
 ## RanEddie ID status
-The sign-in screen is present, but production sign-in is not yet connected. The RanEddie ID integration information available to this project has only included example Authentik/Frontegg configurations, not a deployed issuer, Android public client ID, or redirect URI. A real OIDC Authorization Code + PKCE integration cannot be completed safely without those values. No mock login is used.
+RanEddie ID sign-in is intentionally omitted for this initial version, as requested. The app opens directly to the authenticator. Sign-in can be added later when production OIDC details are ready.
 
 ## Security
 This is an MVP, not a security-audited production authenticator. Do not use it as the only protection for critical accounts until it has been built, tested on devices, and independently reviewed.
