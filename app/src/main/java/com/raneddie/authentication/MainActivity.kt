@@ -32,7 +32,7 @@ class MainActivity : ComponentActivity() {
   super.onCreate(savedInstanceState)
   store = SecretStore(this)
   accounts.addAll(store.load())
-  showLogin()
+  showAccounts()
  }
 
  private fun showLogin() {
@@ -87,7 +87,6 @@ class MainActivity : ComponentActivity() {
    root.addView(card, LinearLayout.LayoutParams(-1, -2).apply { setMargins(0, 10, 0, 4) })
   }
   root.addView(button("Add account") { addMenu() })
-  root.addView(button("Sign out") { showLogin() })
   setContentView(root)
   updateCodes()
   timer = object : CountDownTimer(30_000, 500) {
