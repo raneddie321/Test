@@ -13,7 +13,6 @@ import android.widget.*
 import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
-import androidx.core.view.setPadding
 import com.google.zxing.BinaryBitmap
 import com.google.zxing.MultiFormatReader
 import com.google.zxing.RGBLuminanceSource
@@ -68,7 +67,7 @@ class MainActivity : ComponentActivity() {
    root.addView(empty)
   }
   accounts.toList().forEachIndexed { index, account ->
-   val card = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(16); setBackgroundColor(Color.rgb(31, 34, 42)) }
+   val card = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(16, 16, 16, 16); setBackgroundColor(Color.rgb(31, 34, 42)) }
    card.addView(label(account.issuer, 17f, true))
    card.addView(label(account.label, 13f, false))
    card.addView(label("------", 31f, true).apply { tag = "code_$index"; letterSpacing = 0.12f })
@@ -112,7 +111,7 @@ class MainActivity : ComponentActivity() {
   val issuer = EditText(this).apply { hint = "Service (e.g. GitHub)" }
   val account = EditText(this).apply { hint = "Account name" }
   val secret = EditText(this).apply { hint = "Base32 setup key"; isSingleLine = true }
-  val form = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(20); addView(issuer); addView(account); addView(secret) }
+  val form = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(20, 20, 20, 20); addView(issuer); addView(account); addView(secret) }
   AlertDialog.Builder(this).setTitle("Enter setup key").setView(form)
    .setNegativeButton("Cancel", null).setPositiveButton("Add") { _, _ ->
     runCatching {
